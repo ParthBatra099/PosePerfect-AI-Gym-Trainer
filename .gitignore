@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+assets/*.mp4
+assets/*.avi
+
+*.log
+*.db
+*.sqlite
+
+.env
+
+.DS_Store
+Thumbs.db
